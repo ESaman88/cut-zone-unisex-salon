@@ -1,0 +1,6 @@
+{
+  "name": "Cut Zone — Precision Grooming & Unisex Salon",
+  "description": "Book precision haircuts, skin fades, beard craft, and studio grooming at Cut Zone Unisex Salon in Expo Plaza Mall, Greater Noida.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
